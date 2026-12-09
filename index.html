@@ -16,6 +16,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/v2.css" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='sans-serif' font-weight='bold' fill='%237c5cff'>M</text></svg>" />
 </head>
 <body>
@@ -34,10 +35,10 @@
     </a>
     <nav class="nav__links" id="navLinks">
       <a href="#about">About</a>
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
+      <a href="#news">News</a>
       <a href="#projects">Projects</a>
-      <a href="#demo">Live Demo</a>
+      <a href="#demo">Demos</a>
+      <a href="#publications">Publications</a>
       <a href="#contact">Contact</a>
       <a href="CV.pdf" class="nav__cv" target="_blank" rel="noopener">CV ↗</a>
     </nav>
@@ -50,7 +51,7 @@
   <section class="hero" id="home">
     <canvas class="hero__canvas" id="neuralCanvas"></canvas>
     <div class="hero__inner" data-parallax="-0.18">
-      <p class="hero__eyebrow reveal">Gainesville, FL · University of Florida</p>
+      <p class="hero__eyebrow reveal">Graduate Research Assistant · University of Florida · Gainesville, FL</p>
       <h1 class="hero__title reveal">
         Hi, I'm <span class="grad-text">Mobina Noorani</span>
       </h1>
@@ -62,10 +63,17 @@
         across multiple modalities — reinforcement learning for foundation models, agentic AI with
         tool-use and self-verification, vision-language models, and computer vision.
       </p>
+      <ul class="hero__proof reveal" aria-label="Highlights">
+        <li><strong>Scientific Reports</strong> (Nature Portfolio) 2026</li>
+        <li><strong>WACV 2027</strong> GeoCV workshop paper</li>
+        <li><strong>NeurIPS 2025</strong> UrbanAI workshop paper</li>
+      </ul>
       <div class="hero__cta reveal">
-        <a href="#projects" class="btn btn--primary">View my work</a>
+        <a href="#demo" class="btn btn--primary">▶ Watch the demos</a>
+        <a href="CV.pdf" class="btn btn--ghost" target="_blank" rel="noopener">Download CV</a>
         <a href="#contact" class="btn btn--ghost">Get in touch</a>
       </div>
+      <p class="hero__open reveal"><span class="status-dot"></span> Open to research opportunities starting 2027</p>
       <div class="hero__social reveal">
         <a href="https://github.com/mobinanoorany" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
         <a href="https://scholar.google.com/citations?user=9ZJQCWoAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar">Google Scholar</a>
@@ -100,7 +108,7 @@
         </p>
         <div class="about__stats">
           <div class="stat">
-            <span class="stat__num" data-count="6">0</span>
+            <span class="stat__num" data-count="8">0</span>
             <span class="stat__label">Publications &amp; presentations</span>
           </div>
           <div class="stat">
@@ -112,8 +120,8 @@
             <span class="stat__label">Years in AI &amp; ML research</span>
           </div>
           <div class="stat">
-            <span class="stat__num">4.0</span>
-            <span class="stat__label">GPA across prior degrees</span>
+            <span class="stat__num" data-count="14">0</span>
+            <span class="stat__label">Vision models benchmarked</span>
           </div>
         </div>
       </div>
@@ -122,7 +130,7 @@
         <h3 class="about__edu-title">Education</h3>
         <ol class="timeline">
           <li class="timeline__item">
-            <span class="timeline__date">2023 – Present</span>
+            <span class="timeline__date">2023 – 2026</span>
             <h4>M.Sc, Electrical &amp; Computer Engineering</h4>
             <p>University of Florida</p>
             <span class="timeline__tag">Multimodal Learning · Agentic AI · RL · Computer Vision</span>
@@ -130,18 +138,31 @@
           <li class="timeline__item">
             <span class="timeline__date">2018 – 2021</span>
             <h4>M.Sc, Artificial Intelligence</h4>
-            <p>University of Iran · GPA 4.0 / 4.0</p>
+            <p>Thesis: Facial Emotion and Attribute Recognition with Deep Learning and a Novel Activation Function</p>
             <span class="timeline__tag">Computer Vision · Neural Network Optimization</span>
           </li>
           <li class="timeline__item">
             <span class="timeline__date">2013 – 2017</span>
-            <h4>B.Sc, Information Technology</h4>
-            <p>University of Semnan · GPA 4.0 / 4.0</p>
-            <span class="timeline__tag">Web Development · Network Engineering</span>
+            <h4>B.Sc, Information Technology (Computer Engineering)</h4>
+            <span class="timeline__tag">Web Development · Computer Vision · Image Processing</span>
           </li>
         </ol>
       </div>
     </div>
+  </section>
+
+  <!-- ===== News (v2) ===== -->
+  <section class="section section--alt" id="news">
+    <div class="section__head reveal reveal--left">
+      <span class="section__num">◆</span>
+      <h2 class="section__title">News</h2>
+    </div>
+    <ul class="news reveal">
+      <li><span class="news__date">Jan 2027</span><span>Presenting my building-attributes benchmark at the <strong>GeoCV workshop, WACV 2027</strong> (Orlando).</span></li>
+      <li><span class="news__date">Dec 2026</span><span>At <strong>NeurIPS 2026 in Atlanta</strong>: happy to meet and talk about agents, post-training and evals.</span></li>
+      <li><span class="news__date">Dec 2026</span><span>Released a demo of <strong>Building Explorer</strong>, my agentic AI app for city-scale building data.</span></li>
+      <li><span class="news__date">2026</span><span><strong>Demand-Oriented Regionalization with Local Data</strong> published in <em>Scientific Reports</em> (Nature Portfolio).</span></li>
+    </ul>
   </section>
 
   <!-- ===== Research focus ===== -->
@@ -203,7 +224,8 @@
           <p class="exp__org">University of Florida</p>
           <ul>
             <li>Training a large vision-language model with reinforcement learning (GRPO) to autonomously reason, retrieve external knowledge, and self-verify answers — deployed on multi-GPU HPC with FSDP, vLLM, and Ray.</li>
-            <li>Building an agentic AI pipeline to detect &amp; classify architectural elements (roof condition, sill height, building typology) from satellite and street-view imagery.</li>
+            <li>Building <strong>Building Explorer</strong>, an agentic AI app where a local LLM answers plain-language questions about every building in a neighborhood by calling the app's own tools, with sources and human approval for every action.</li>
+            <li>Benchmarked 10 general-purpose VLMs against 4 specialized models for building attributes from street and aerial imagery, with time-checked labels (WACV 2027 GeoCV workshop).</li>
             <li>Created <strong>RepSC-SOM</strong>, a novel spatially-constrained self-organizing map that outperforms standard baselines on real-world contamination hotspot detection.</li>
           </ul>
         </div>
@@ -260,6 +282,16 @@
     </div>
     <ul class="pubs">
       <li class="pub reveal">
+        <div class="pub__venue">WACV 2027 Workshop · GeoCV · accepted</div>
+        <h3>Generalist vs. Specialist Vision Models for Building Attributes: A Cross-Region Evaluation with Time-Checked Labels</h3>
+        <p class="pub__authors"><strong>M. Noorani</strong></p>
+      </li>
+      <li class="pub reveal">
+        <div class="pub__venue">Manuscript · in submission · 2026</div>
+        <h3>Agentic Multimodal VQA with Reinforcement Learning &amp; Retrieval</h3>
+        <p class="pub__authors"><strong>M. Noorani</strong> et al.</p>
+      </li>
+      <li class="pub reveal">
         <div class="pub__venue">Scientific Reports · Nature Portfolio · 2026</div>
         <h3>Demand-Oriented Regionalization with Local Data</h3>
         <p class="pub__authors"><strong>M. Noorani</strong>, S. Gao, C. Chen, K. Saldana Ochoa</p>
@@ -307,8 +339,58 @@
     </div>
     <div class="projects">
 
-      <article class="project project--feature reveal">
-        <div class="project__tag">Featured · Live demo below</div>
+      <article class="project project--feature project--media reveal">
+        <div class="project__tag">Featured · Agentic AI · Demo video below</div>
+        <div class="project__split">
+          <div>
+            <h3>Building Explorer — an agentic AI app for city-scale building data</h3>
+            <p>
+              Ask in plain words — <em>"How many homes here are in a flood zone and built before 1980?"</em> —
+              and a local LLM agent picks the app's own tools (county and parcel records, LiDAR heights,
+              FEMA flood maps, photo analysis with VLMs and SAM&nbsp;3) to answer with exact counts, a map,
+              and the source of every value. Actions that cost time or money run only after the user approves them.
+            </p>
+            <ul class="project__points">
+              <li><strong>Tool-calling agent:</strong> every button is a tool the model can call; numbers always come from the tools, never from the model.</li>
+              <li><strong>Human in the loop:</strong> data collection and photo runs need a click; the agent can only propose them.</li>
+              <li><strong>Every building of a city:</strong> 2D and 3D maps with heights from LiDAR.</li>
+            </ul>
+            <div class="project__tech">
+              <span>LLM agents</span><span>Tool calling</span><span>Ollama · Qwen3</span><span>VLMs</span><span>SAM 3</span><span>FastAPI</span><span>Geospatial</span>
+            </div>
+            <div class="project__links">
+              <a href="#demo" class="btn btn--primary btn--sm" data-open-tab="explorer">▶ Watch the demo</a>
+            </div>
+          </div>
+          <div class="project__media-box project__media-box--placeholder" aria-label="Demo video placeholder">
+            <span>Demo video<br><small>recorded from the running app</small></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project--feature project--media reveal">
+        <div class="project__tag">Benchmark · WACV 2027 workshop</div>
+        <div class="project__split">
+          <div>
+            <h3>Generalist vs. Specialist Vision Models for Building Attributes</h3>
+            <p>
+              Can general-purpose VLMs replace specialized models for reading buildings from photos? I compared
+              10 VLMs (Claude, Gemini, Qwen, Gemma, Llama, Mistral) with 4 specialized models on floors, year built,
+              wall and roof attributes, and window/door counts, across the UK, seven cities, and Florida, with
+              reference labels checked against LiDAR, county records, and permit dates.
+            </p>
+            <div class="project__tech">
+              <span>VLM evaluation</span><span>Zero-shot</span><span>SAM 3</span><span>LiDAR</span><span>Bootstrap CIs</span>
+            </div>
+          </div>
+          <figure class="project__media-box">
+            <img src="assets/benchmark_method.png" alt="Benchmark pipeline: photos and fixed questions go to generalist VLMs, specialist models and detectors; reference labels come from county records, LiDAR and photo-date checks; evaluation joins them and reports macro-F1 with 95% ranges." loading="lazy" />
+          </figure>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__tag">Live demo below</div>
         <h3>RepSC-SOM — Spatial Regionalization</h3>
         <p>
           A novel spatially-constrained self-organizing map with representative initialization,
@@ -350,17 +432,6 @@
       </article>
 
       <article class="project reveal">
-        <h3>Campus Vulnerability — Flood Object Detection</h3>
-        <p>
-          An object detection system that identifies and classifies flood-prone architectural
-          features from satellite &amp; street-view imagery for campus vulnerability assessment.
-        </p>
-        <div class="project__tech">
-          <span>OpenCV</span><span>Object Detection</span><span>VLMs</span>
-        </div>
-      </article>
-
-      <article class="project reveal">
         <h3>Facial Trait &amp; Multimodal Sentiment</h3>
         <p>
           Deep models predicting 42 psychological attributes from facial images with a novel
@@ -380,20 +451,31 @@
     <span class="section__ghost" data-parallax="0.12" aria-hidden="true">06</span>
     <div class="section__head reveal reveal--left">
       <span class="section__num">06</span>
-      <h2 class="section__title">Interactive demo — Self-Organizing Map</h2>
+      <h2 class="section__title">Demos</h2>
     </div>
     <div class="demo-wrap">
     <p class="demo__intro reveal">
-      Explore the work behind my
-      <a href="https://github.com/mobinanoorany/reps_som_regionalization" target="_blank" rel="noopener">RepSC-SOM</a>
-      regionalization research two ways — a <strong>quick in-browser demo</strong> of the core
-      Self-Organizing Map idea, or the <strong>full Regionalization Studio app</strong> I built, running live.
+      See my systems running: <strong>Building Explorer</strong>, my agentic AI app, and
+      <a href="https://github.com/mobinanoorany/reps_som_regionalization" target="_blank" rel="noopener">RepSC-SOM</a>,
+      my regionalization method, as a video, an in-browser demo, and the full live app.
     </p>
 
     <div class="demo-tabs reveal" role="tablist">
-      <button class="demo-tab is-active" data-tab="video" role="tab" aria-selected="true">🎬 Video walkthrough</button>
-      <button class="demo-tab" data-tab="quick" role="tab" aria-selected="false">⚡ Quick browser demo</button>
-      <button class="demo-tab" data-tab="live" role="tab" aria-selected="false">▶ Full live app</button>
+      <button class="demo-tab is-active" data-tab="explorer" role="tab" aria-selected="true">🏙️ Building Explorer</button>
+      <button class="demo-tab" data-tab="video" role="tab" aria-selected="false">🎬 RepSC-SOM walkthrough</button>
+      <button class="demo-tab" data-tab="quick" role="tab" aria-selected="false">⚡ SOM in your browser</button>
+      <button class="demo-tab" data-tab="live" role="tab" aria-selected="false">▶ Live SOM app</button>
+    </div>
+
+    <!-- Panel 0: Building Explorer video (v2) -->
+    <div class="demo-panel is-active" id="tab-explorer" role="tabpanel">
+      <p class="demo__intro">
+        A 90-second walkthrough: choose a neighborhood, ask the agent questions in plain words, see the
+        tools it called and the sources behind every number, then explore the buildings in 3D.
+      </p>
+      <div class="demo__video-wrap project__media-box--placeholder demo__placeholder">
+        <span>Building Explorer demo video goes here<br><small>(next step: I record it from the running app)</small></span>
+      </div>
     </div>
 
     <!-- Panel 1: quick JS demo -->
@@ -469,7 +551,7 @@
       </p>
     </div>
     <!-- Panel 3: video walkthrough -->
-    <div class="demo-panel is-active" id="tab-video" role="tabpanel">
+    <div class="demo-panel" id="tab-video" role="tabpanel">
       <p class="demo__intro">
         A recorded walkthrough of the <strong>RepSC-SOM</strong> regionalization pipeline — from data
         upload through region-growing refinement and hotspot detection.
@@ -524,11 +606,11 @@
       <h2 class="section__title">Get in touch</h2>
     </div>
     <div class="contact__inner reveal">
-      <span class="contact__badge"><span class="status-dot"></span> Available for 2026 PhD positions</span>
+      <span class="contact__badge"><span class="status-dot"></span> Open to research opportunities starting 2027</span>
       <p class="contact__lead">
-        I'm always open to <strong>research collaborations</strong>, <strong>PhD opportunities</strong>,
-        and good conversations about reasoning-capable, multimodal AI. Whether you have a project in
-        mind or just want to talk shop — I'd love to hear from you, and I usually reply within a day.
+        I'm happy to talk about <strong>research roles</strong>, <strong>collaborations</strong>,
+        and reasoning-capable, multimodal AI. Whether you have a project in mind or just want to
+        talk shop, I'd love to hear from you. I usually reply within a day.
       </p>
 
       <div class="contact__email-card">

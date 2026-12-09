@@ -1,0 +1,51 @@
+/* v2 additions (2026-12-08): highlights in the hero, News, projects with media */
+
+/* Hero: three proof points + "open to" line */
+.hero__proof {
+  list-style: none; display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.4rem; padding: 0;
+}
+.hero__proof li {
+  font-size: .86rem; color: var(--muted);
+  background: rgba(255,255,255,.04); border: 1px solid var(--border);
+  padding: .35rem .8rem; border-radius: 999px;
+}
+.hero__proof strong { color: var(--text); font-weight: 600; }
+.hero__open {
+  display: inline-flex; align-items: center; gap: .55rem; margin-top: 1.4rem;
+  font-family: 'JetBrains Mono', monospace; font-size: .82rem; color: var(--accent-2);
+}
+.hero__open .status-dot { display: inline-block; }
+
+/* News */
+.news { list-style: none; padding: 0; display: grid; gap: .2rem; max-width: 860px; }
+.news li {
+  display: grid; grid-template-columns: 110px 1fr; gap: 1.2rem; align-items: baseline;
+  padding: .9rem 0; border-bottom: 1px solid var(--border); color: var(--muted);
+}
+.news li:last-child { border-bottom: 0; }
+.news strong { color: var(--text); font-weight: 600; }
+.news__date { font-family: 'JetBrains Mono', monospace; font-size: .8rem; color: var(--accent-2); }
+
+/* Projects with a picture or a video next to the text */
+.project__split { display: grid; grid-template-columns: 1.05fr 1fr; gap: 1.8rem; align-items: center; }
+.project__points { margin: .9rem 0 0; padding-left: 1.1rem; color: var(--muted); font-size: .9rem; }
+.project__points li { margin: .3rem 0; }
+.project__points strong { color: var(--text); font-weight: 600; }
+.project__media-box {
+  margin: 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--border);
+  background: #fff; box-shadow: 0 8px 30px rgba(0,0,0,.35);
+}
+.project__media-box img, .project__media-box video { display: block; width: 100%; height: auto; }
+.project__media-box--placeholder {
+  display: grid; place-items: center; text-align: center; aspect-ratio: 16 / 9;
+  background: repeating-linear-gradient(135deg, rgba(124,92,255,.10) 0 14px, rgba(32,227,200,.06) 14px 28px), var(--surface-2);
+  color: var(--text); font-family: 'Space Grotesk', sans-serif; font-size: 1.05rem;
+  border: 1px dashed rgba(124,92,255,.5);
+}
+.project__media-box--placeholder small { color: var(--muted); font-family: 'Inter', sans-serif; font-size: .8rem; }
+.demo__placeholder { min-height: 320px; }
+
+@media (max-width: 900px) {
+  .project__split { grid-template-columns: 1fr; }
+  .news li { grid-template-columns: 1fr; gap: .2rem; }
+}
