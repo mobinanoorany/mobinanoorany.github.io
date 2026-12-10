@@ -9,6 +9,7 @@
   <meta property="og:title" content="Mobina Noorani — AI Researcher" />
   <meta property="og:description" content="Agentic AI, vision-language models, RL for foundation models, computer vision." />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://mobinanoorany.github.io/assets/mobina_noorani.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet" />
@@ -78,7 +79,7 @@
     <ul class="news">
       <li><time>Jan 2027</time><span>Presenting my building-attributes benchmark at the <strong>GeoCV workshop, WACV 2027</strong> in Orlando.</span></li>
       <li><time>Dec 2026</time><span>At <strong>NeurIPS 2026</strong> in Atlanta. Happy to meet and talk about agents, post-training and evals.</span></li>
-      <li><time>Dec 2026</time><span>New demo video of <strong>Building Explorer</strong>, my agentic AI app for city-scale building data.</span></li>
+      <li><time>Dec 2026</time><span>New short videos: <strong>agentic multimodal VQA</strong>, <strong>Building Explorer</strong> (my agentic AI app for city-scale building data), and my <strong>VLM benchmark</strong>.</span></li>
       <li><time>2026</time><span><strong>Demand-Oriented Regionalization with Local Data</strong> published in <em>Scientific Reports</em>.</span></li>
       <li><time>Dec 2025</time><span>Paper at the <strong>NeurIPS 2025 UrbanAI workshop</strong>.</span></li>
     </ul>
@@ -87,6 +88,29 @@
   <!-- ===== Projects & demos ===== -->
   <section id="projects">
     <h2>Projects &amp; demos</h2>
+
+    <article class="proj">
+      <div class="proj__media"><video src="assets/vqa_demo.mp4" poster="assets/vqa_poster.jpg" controls muted playsinline preload="metadata" aria-label="Agentic multimodal VQA video, about one minute: real OK-VQA questions with the trained model's own reasoning, Wikipedia searches and answers, and one real GRPO training group"></video></div>
+      <div class="proj__text">
+        <p class="kicker">Multimodal RL · manuscript in submission</p>
+        <h3>Agentic multimodal VQA with RL &amp; retrieval</h3>
+        <p>
+          A vision-language model trained with reinforcement learning (GRPO) to reason over images, decide when
+          to retrieve, and check its own answers before it replies.
+        </p>
+        <ul>
+          <li>Answers from the image when it can, and searches Wikipedia only when the question needs outside knowledge.</li>
+          <li>Reasons over the retrieved passages before it answers.</li>
+          <li>FAISS retrieval over 21M Wikipedia passages; training on 4× B200 GPUs with FSDP, vLLM and Ray.</li>
+        </ul>
+        <p class="tags">GRPO · agentic retrieval · self-verification · VLMs · FAISS · vLLM · FSDP · Ray</p>
+        <p class="credit">Video: real OK-VQA questions and the model's own outputs during GRPO training. Photos: COCO / Flickr
+          (<a href="http://farm3.staticflickr.com/2302/2174774230_14f26f79e1_z.jpg" target="_blank" rel="noopener">1</a>,
+          <a href="http://farm3.staticflickr.com/2751/4467959514_cbb97d34df_z.jpg" target="_blank" rel="noopener">2</a>,
+          <a href="http://farm2.staticflickr.com/1164/1390248534_75331e3673_z.jpg" target="_blank" rel="noopener">3</a>),
+          CC BY 2.0 / CC BY-SA 2.0.</p>
+      </div>
+    </article>
 
     <article class="proj">
       <div class="proj__media"><video src="assets/building_explorer_demo.mp4" poster="assets/building_explorer_poster.jpg" controls muted playsinline preload="metadata" aria-label="Building Explorer demo video, about one minute"></video></div>
@@ -122,7 +146,7 @@
     </article>
 
     <article class="proj">
-      <div class="proj__media"><video src="assets/work-demo.mp4" controls muted playsinline preload="metadata"></video></div>
+      <div class="proj__media"><video src="assets/work-demo.mp4" poster="assets/repsc_som_poster.jpg" controls muted playsinline preload="metadata" aria-label="Agentic regionalization demo: a chat agent sets up flood data for Jacksonville, Florida and runs RepSC-SOM"></video></div>
       <div class="proj__text">
         <p class="kicker">Spatial ML · Scientific Reports 2026</p>
         <h3>RepSC-SOM: spatially-constrained self-organizing maps</h3>
@@ -130,6 +154,10 @@
           A new self-organizing map with representative initialization, adaptive geographic filtering, and
           region-growing refinement. On flood-induced <em>E. coli</em> contamination in Jacksonville, it finds
           hotspots more accurately than census tracts and standard units.
+        </p>
+        <p>
+          The video shows the agentic version (NeurIPS 2025 UrbanAI workshop): a chat agent asks for the area and
+          hazard, sets up the data layers, and runs RepSC-SOM.
         </p>
         <p class="btns">
           <a href="https://regionalizationmobinanoorani.streamlit.app" target="_blank" rel="noopener">▶ Live app</a>
@@ -140,10 +168,6 @@
     </article>
 
     <div class="mini">
-      <article>
-        <h3>Multimodal VQA with RL &amp; agentic retrieval</h3>
-        <p>A VLM trained with GRPO to reason over images, decide when to retrieve, and self-verify. FAISS retrieval over 21M Wikipedia passages; 4× B200 GPUs with FSDP, vLLM and Ray.</p>
-      </article>
       <article>
         <h3>Agentic AI planning support</h3>
         <p>LLM reasoning, planning and human-in-the-loop interaction for disaster-adaptation regionalization, built on RepSC-SOM (NeurIPS 2025 UrbanAI workshop).</p>
@@ -161,7 +185,7 @@
     <ol class="pubs">
       <li><span class="badge">WACV-W '27</span><div>
         <b>Generalist vs. Specialist Vision Models for Building Attributes: A Cross-Region Evaluation with Time-Checked Labels</b>
-        <p><u>M. Noorani</u>. <i>GeoCV Workshop at WACV 2027</i>, accepted.</p></div></li>
+        <p><u>M. Noorani</u>, K. Saldana Ochoa. <i>GeoCV Workshop at WACV 2027</i>, accepted.</p></div></li>
       <li><span class="badge">Sci. Rep. '26</span><div>
         <b>Demand-Oriented Regionalization with Local Data</b>
         <p><u>M. Noorani</u>, S. Gao, C. Chen, K. Saldana Ochoa. <i>Scientific Reports</i>, 2026. <a href="https://www.nature.com/articles/s41598-026-47764-4" target="_blank" rel="noopener">[paper]</a> <a href="https://github.com/mobinanoorany/reps_som_regionalization" target="_blank" rel="noopener">[code]</a></p></div></li>
@@ -182,7 +206,7 @@
         <p><u>M. Noorani</u> et al. <i>Resilient Coasts Summit</i>, Dec 2024.</p></div></li>
       <li><span class="badge badge--grey">Poster '24</span><div>
         <b>Campus Flood Assessment through a Web-Interface Powered by AI</b>
-        <p><u>M. Noorani</u>, C. Chen, K. Smith, K. Saldana Ochoa. <i>Symposium on Flooding Adaptation</i>, Oct 2024. <a href="https://conference.ifas.ufl.edu/flooding/documents/posters/3-Mobina-Noorani-Poster.pdf" target="_blank" rel="noopener">[poster]</a></p></div></li>
+        <p><u>M. Noorani</u>, C. Chen, K. Smith, K. Saldana Ochoa. <i>Symposium on Flooding Adaptation</i>, Oct 2024.</p></div></li>
     </ol>
   </section>
 
