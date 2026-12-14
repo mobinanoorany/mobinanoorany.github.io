@@ -1,0 +1,142 @@
+/* Mobina Noorani — site v4 (design B · Academic) */
+:root {
+  --ink: #111827;
+  --text: #1F2937;
+  --body: #374151;
+  --muted: #4B5563;
+  --soft: #6B7280;
+  --line: #E5E7EB;
+  --accent: #4338CA;
+  --accent-dark: #312E81;
+  --accent-bg: #EEF2FF;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { margin: 0; font: 16px/1.6 var(--sans); color: var(--ink); background: #fff; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--accent-dark); text-decoration: underline; }
+img, video { display: block; max-width: 100%; }
+h1, h2, h3 { margin: 0; line-height: 1.25; }
+p { margin: 0; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+.mono { font-family: var(--mono); }
+
+/* Top bar */
+.top { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.top__in { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 62px; }
+.top__name { font-weight: 600; font-size: 18px; color: var(--ink); white-space: nowrap; }
+.top__name:hover { color: var(--ink); text-decoration: none; }
+.top__nav { display: flex; align-items: center; gap: 24px; font-size: 15px; }
+.top__nav a { color: var(--body); white-space: nowrap; }
+.top__nav a:hover { color: var(--accent); text-decoration: none; }
+.top__nav .top__cv { color: #fff; background: var(--accent); padding: 7px 16px; border-radius: 6px; font-weight: 600; }
+.top__nav .top__cv:hover { color: #fff; background: var(--accent-dark); }
+
+/* Two-column layout */
+.layout { display: flex; gap: 64px; align-items: flex-start; padding-top: 56px; padding-bottom: 80px; }
+.side { flex: 0 0 290px; display: flex; flex-direction: column; gap: 22px; }
+.main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 72px; }
+
+/* Profile column */
+.side__photo { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 16px; }
+.side h1 { font-size: 32px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 6px; }
+.side__role { color: var(--muted); font-size: 15px; line-height: 1.5; }
+.open { display: flex; gap: 10px; align-items: flex-start; background: #ECFDF5; color: #065F46; border-radius: 10px; padding: 12px 14px; font-size: 14px; line-height: 1.45; }
+.open::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: 6px; border-radius: 50%; background: #10B981; }
+.links { display: flex; flex-direction: column; gap: 2px; font-size: 15px; }
+.links a { display: flex; align-items: center; gap: 12px; color: var(--text); padding: 6px 0; }
+.links a:hover { color: var(--accent); text-decoration: none; }
+.links svg { width: 18px; height: 18px; flex: none; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.label { font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--soft); margin-bottom: 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; }
+.chips span { background: var(--accent-bg); color: #3730A3; padding: 4px 10px; border-radius: 6px; }
+
+/* Section headings */
+.kicker { font-family: var(--mono); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+.h2 { font-size: 30px; letter-spacing: -0.01em; }
+.h2--small { font-size: 24px; }
+.head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.head .mono { font-size: 13px; color: var(--soft); }
+
+/* About */
+.lead { font-size: 21px; line-height: 1.55; margin-bottom: 16px; }
+.about2 { font-size: 17px; color: var(--muted); }
+.about2 b { color: var(--ink); }
+
+/* Projects */
+.proj { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 32px; padding: 32px 0; border-bottom: 1px solid var(--line); }
+.proj__media { position: relative; }
+.proj__media video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; background: #111827; }
+.badge { display: inline-block; margin-right: 10px; background: var(--accent); color: #fff; font-size: 12px; line-height: 1.5; padding: 1px 8px; border-radius: 5px; }
+.proj__meta { font-family: var(--mono); font-size: 13px; color: var(--soft); margin-bottom: 8px; }
+.proj h3 { font-size: 22px; line-height: 1.3; margin-bottom: 10px; }
+.proj__desc { color: var(--body); margin-bottom: 10px; }
+.proj__tags { font-size: 14px; color: var(--soft); }
+.credit { font-size: 12.5px; color: var(--soft); margin-top: 10px; line-height: 1.5; }
+.credit a { color: var(--soft); text-decoration: underline; }
+.btns { display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; font-weight: 600; margin-top: 4px; }
+.btns a { border: 1px solid #C7D2FE; padding: 6px 13px; border-radius: 6px; }
+.btns a:hover { text-decoration: none; background: var(--accent-bg); }
+.btns .btn--main { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btns .btn--main:hover { background: var(--accent-dark); color: #fff; }
+.also { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; padding-top: 28px; font-size: 15px; color: var(--muted); }
+.also b { color: var(--ink); }
+
+/* Publications */
+.year { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 28px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.year:last-child { border-bottom: 0; }
+.year__n { font-family: var(--mono); font-size: 15px; color: var(--soft); }
+.year__list { display: flex; flex-direction: column; gap: 18px; }
+.pub__t { font-weight: 600; font-size: 17px; line-height: 1.4; }
+span.pub__t { color: var(--ink); }
+.pub__a { margin-top: 4px; color: var(--muted); font-size: 15px; }
+.pub__a b { color: var(--ink); }
+
+/* News */
+.news { display: flex; flex-direction: column; gap: 14px; }
+.news li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 2px 24px; }
+.news time { font-family: var(--mono); font-size: 14px; color: var(--accent); padding-top: 2px; }
+ul.news, ul.cv { list-style: none; margin: 0; padding: 0; }
+
+/* Experience & education */
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.cv { display: flex; flex-direction: column; gap: 16px; font-size: 15px; }
+.cv time { display: block; font-family: var(--mono); font-size: 13px; color: var(--soft); }
+.cv p { margin-top: 4px; color: var(--muted); }
+.skills { font-size: 15px; color: var(--muted); }
+.skills b { color: var(--ink); }
+
+.foot { border-top: 1px solid var(--line); }
+.foot__in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 28px 32px; font-size: 14px; color: var(--soft); }
+
+/* Tablet and phone */
+@media (max-width: 960px) {
+  .layout { flex-direction: column; gap: 48px; padding-top: 32px; }
+  .side { flex: none; width: 100%; display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 18px 24px; align-items: start; }
+  .side__photo { grid-row: span 2; }
+  .side__who, .open { grid-column: 2; }
+  .links, .side__interests { grid-column: 1 / -1; }
+  .links { flex-direction: row; flex-wrap: wrap; gap: 4px 20px; }
+  .main { gap: 56px; }
+}
+@media (max-width: 760px) {
+  .wrap { padding: 0 20px; }
+  .foot__in { padding: 24px 20px; }
+  .top__nav { gap: 14px; font-size: 14px; }
+  .top__nav .hide-sm { display: none; }
+  .proj, .also, .two { grid-template-columns: minmax(0, 1fr); }
+  .proj { gap: 18px; }
+  .lead { font-size: 19px; }
+  .year { grid-template-columns: minmax(0, 1fr); }
+  .news li { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .side { grid-template-columns: 96px minmax(0, 1fr); }
+  .side__photo { grid-row: auto; }
+  .open { grid-column: 1 / -1; }
+  .side h1 { font-size: 26px; }
+  .top__name { font-size: 16px; }
+  .top__nav .hide-xs { display: none; }
+}
